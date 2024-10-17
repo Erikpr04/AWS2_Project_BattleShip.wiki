@@ -1,8 +1,8 @@
 ## SUMA
-* Un toque a un barco suma 10 puntos.
+* Un toque a un pez suma 10 puntos.
 * Más de un toque al agua seguido genera una racha, los puntos que se suman son iguales a la cantidad de racha multiplicado por los 10 iniciales.
   * La racha se resetea al tocar un agua.
-* Al tocar un barco se reciben puntos extra si se ha producido dentro de los 5 primeros minutos:
+* Al tocar un pez se reciben puntos extra si se ha producido dentro de los 5 primeros minutos:
   * Si ha sido dentro del primer minuto, se suman 100 puntos extra.
   * Si ha sido dentro del segundo minuto, se suman 75 puntos extra.
   * Si ha sido dentro del tercer minuto, se suman 50 puntos extra.
@@ -12,7 +12,7 @@
 ## RESTA
 * Un toque al agua resta 1 punto.
 * Más de un toque al agua seguido genera una racha, los puntos que se restan son iguales a la cantidad de racha.
-  * La racha se resetea al tocar un barco.
+  * La racha se resetea al tocar un pez.
 
 
 ## EJEMPLO
