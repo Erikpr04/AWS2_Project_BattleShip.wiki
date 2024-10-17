@@ -1,6 +1,9 @@
 ## TEMÁTICA
 Shoreline Strike es un juego tipo Hundir la Flota ambientado en un día de playa y pesca. El menú principal nos presenta la toalla del jugador posada en la arena. Una vez comenzada la partida nos adentramos en el mar encontrando el área de pesca. Cada vez que al disparar acertamos un pez, la casilla se mostrará en rojo, y una vez tengamos el pez tocado al completo y por lo tanto "hundido", este, paradójicamente flotará a la superficie dejándonos ver la presa obtenida.
 
+![Captura desde 2024-10-17 12-22-45](https://github.com/user-attachments/assets/6b6d9c6d-0779-4cc2-af98-9ce0df65dc8e)
+![Captura desde 2024-10-17 12-22-57](https://github.com/user-attachments/assets/0fba4057-c6e7-49b8-9108-e047715132e4)
+
 
 ## ESTILO
 Shoreline Strike usa un estilo estético en el que predomina la simplicidad y la suavidad, creando una atmósfera amigable y relajada. Las formas son redondeadas tanto en las letras como en los dibujos, refuerzan la coherencia visual y la sensación de tranquilidad y fluidez.
@@ -11,19 +14,23 @@ Cada escenario del juego tiene una paleta diferente acorde con el espacio corres
 
 ### INICIO
 En el escenario de playa predominan los colores cálidos generando una sensación de día soleado, contrastando con el azul que diferencia la toalla y delimita el espacio del menú.
+
 ![paletaIndex](https://github.com/user-attachments/assets/6fcca78c-9986-44bb-b801-c96b62819356)
 
 
 ### CUADRÍCULA
 El área de juego presenta colores más suaves. Un azul predominante que aporta serenidad y transmite la tranquilidad del mar, y un rojo que aunque resalta, está cuidadosamente equilibrado para no desentonar manteniendo la armonía del escenario.
+
 ![paletaTabla](https://github.com/user-attachments/assets/d67198e5-5405-4e54-aafe-d09f8a0c15ba)
 
 ### PECES
 Los peces presentan una variedad de colores que, aunque diferentes entre sí, mantienen una armonía visual conjunta. Sus tonos destacan frente al fondo, creando un contraste atractivo sin perder la cohesión con el entorno.
+
 ![paletaPeces](https://github.com/user-attachments/assets/d7b3c5f3-eca3-4dfd-af0f-8edb6b3eca21)
 
 ## MAQUETADO
-A continuación se muestran los diseños iniciales hechos en PhotoShop.
+A continuación se muestran los diseños iniciales hechos en PhotoShop y Paint Tool SAI.
+
 ![index](https://github.com/user-attachments/assets/3af863f7-31ea-4c26-af9b-1a30ee07d129)
 ![game](https://github.com/user-attachments/assets/45d1c656-5e40-460d-9156-abc74d17375b)
 
