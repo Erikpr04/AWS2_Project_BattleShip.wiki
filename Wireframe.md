@@ -1,9 +1,28 @@
 ## index.php
 Página principal.
 * Botón "Classic Game" enlaza con game.php
+* Botón "Training" enlaza con tutorial.php
 * Botón "Hall of Fame" enlaza con ranking.php
 
-![index](https://github.com/user-attachments/assets/5d31afbc-5a81-4430-9dc8-4a8e17aafa81)
+![index2](https://github.com/user-attachments/assets/3f7e34c1-ce5c-4ea7-838d-1bc2786941c9)
+
+
+## tutorial.php
+Página de partida tutorial.
+* Tabla interactiva
+* Texto tiempo actualizado a tiempo real
+* Texto puntuación actualizado a tiempo real
+
+![tutorial](https://github.com/user-attachments/assets/cab50ba8-f6cf-4903-81dc-7b57a322ccc3)
+
+
+## game.php
+Página de partida clásica.
+* Tabla interactiva
+* Texto tiempo actualizado a tiempo real
+* Texto puntuación actualizado a tiempo real
+
+![game2](https://github.com/user-attachments/assets/b928eb0f-158e-4777-8904-d01f2f18decb)
 
 
 ## ranking.php
@@ -12,14 +31,6 @@ Página de rankings.
 * Botones "< 1 2 3 >" navega entre los rankings
 
 ![ranking](https://github.com/user-attachments/assets/506e146d-7395-42a2-bccd-ad29b259ccbb)
-
-
-## game.php
-Página de partida.
-* Tabla interactiva
-* Texto tiempo actualizado a tiempo real
-* Texto puntuación actualizado a tiempo real
-![game](https://github.com/user-attachments/assets/405835d0-6774-47c9-92a3-68886ca64782)
 
 
 ## win.php
@@ -34,7 +45,9 @@ Página de partida ganada.
 
 ## lose.php
 Página de partida perdida.
+* Input para escribir el nombre
+* Botón "Save" para guardar el nombre
 * Botón "Main Menu" enlaza con index.php
 * Botón "Hall of Fame" enlaza con ranking.php
 
-![lose](https://github.com/user-attachments/assets/1f9a04b5-97bf-483d-89ef-80f7fadad553)
+![lose2](https://github.com/user-attachments/assets/b208083a-2b15-43ac-81b7-a91ba8155f7c)
