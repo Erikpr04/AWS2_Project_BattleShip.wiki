@@ -34,7 +34,12 @@ A continuación se muestran los diseños iniciales hechos en PhotoShop y Paint T
 ![index](https://github.com/user-attachments/assets/3af863f7-31ea-4c26-af9b-1a30ee07d129)
 ![game](https://github.com/user-attachments/assets/45d1c656-5e40-460d-9156-abc74d17375b)
 
+![star](https://github.com/user-attachments/assets/a262e299-e0c9-4b05-bfc5-6735a0adb7d5)
+
 ![fish](https://github.com/user-attachments/assets/52f28fd8-d3ff-44d6-a06a-ecc4ff26cc98)
+
 ![squid](https://github.com/user-attachments/assets/98d8e730-e54a-429d-97d3-bbba451809fa)
+
 ![swordfish](https://github.com/user-attachments/assets/df8c44dc-efd0-46c5-acc4-866a397eae9b)
+
 ![eel](https://github.com/user-attachments/assets/1ace8c5d-6ecb-4848-bd04-6ab17ce948e3)
