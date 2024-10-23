@@ -8,6 +8,7 @@
   * Si ha sido dentro del tercer minuto, se suman 50 puntos extra.
   * Si ha sido dentro del cuarto minuto, se suman 25 puntos extra.
   * Si ha sido dentro del quinto minuto, se suman 5 puntos extra.
+* Al ganar la partida se reciben 500 puntos extra.
 
 ## RESTA
 * Un toque al agua resta 1 punto.
