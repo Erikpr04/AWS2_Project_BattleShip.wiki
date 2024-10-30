@@ -43,3 +43,5 @@ A continuación se muestran los diseños iniciales hechos en PhotoShop y Paint T
 ![swordfish](https://github.com/user-attachments/assets/df8c44dc-efd0-46c5-acc4-866a397eae9b)
 
 ![eel](https://github.com/user-attachments/assets/1ace8c5d-6ecb-4848-bd04-6ab17ce948e3)
+
+![bubble](https://github.com/user-attachments/assets/45b8b7dd-9571-4505-a500-f8d6d6ca2fff)
