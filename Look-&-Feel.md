@@ -44,4 +44,5 @@ A continuación se muestran los diseños iniciales hechos en PhotoShop y Paint T
 
 ![eel](https://github.com/user-attachments/assets/1ace8c5d-6ecb-4848-bd04-6ab17ce948e3)
 
-![bubble](https://github.com/user-attachments/assets/45b8b7dd-9571-4505-a500-f8d6d6ca2fff)
+![burbujasconfondo](https://github.com/user-attachments/assets/2a34acfe-c15e-4815-9f6d-4e90a19c7d6c)
+![xarxaconfondo](https://github.com/user-attachments/assets/b174d516-aca5-483d-8362-bc4dc44e64d5)
